@@ -1,0 +1,1 @@
+software engineering is the systematic approach to the development, operation and maintenance of software. It involves applying engineering principles to ensure software is reliable, efficient and meets user needs. Software engineers use various tools, methods and processes to design, build, test and manage software systems effectively.
